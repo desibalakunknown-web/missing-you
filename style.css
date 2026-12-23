@@ -616,7 +616,7 @@ font-size: 40px;
 }
 
 .env{
-    min-height: 120vh;
+    min-height: 140vh;
     display: flex;
     justify-content: center;
     text-align: center;
